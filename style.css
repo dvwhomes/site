@@ -144,3 +144,40 @@ body { font-weight: 400; }
   .role-grid ul { font-size: calc(12 * var(--u)); line-height: 1.3; }
   .service-grid ul { font-size: calc(11.5 * var(--u)); line-height: 1.35; }
 }
+
+/* Homepage Atlas feature — isolated from original website styling. */
+.atlas-feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,32%);grid-template-areas:"heading map" "body map";column-gap:clamp(18px,3vw,48px);row-gap:12px;align-items:center;padding:clamp(20px,2.4vw,36px) 0;border-bottom:1px solid var(--line)}
+.atlas-heading{grid-area:heading;align-self:end;border-left:4px solid var(--orange);padding-left:16px}
+.atlas-heading h2{font-size:clamp(15px,1.65vw,24px);font-weight:600;line-height:1.2;letter-spacing:1.1px;text-transform:uppercase}
+.atlas-tagline{font-size:clamp(28px,3.25vw,47px);font-weight:300;font-style:italic;color:var(--orange);line-height:1.05;letter-spacing:-1px;margin-top:5px;white-space:nowrap}
+.atlas-tagline span{color:inherit;font-weight:inherit}
+.atlas-map{grid-area:map;display:block;align-self:center;border:1px solid var(--line);background:var(--pale)}
+.atlas-map img{display:block;width:100%;height:auto}
+.atlas-body{grid-area:body;align-self:start}
+.atlas-question{font-size:clamp(17px,1.8vw,26px);line-height:1.28;max-width:39em}
+.atlas-instructions{font-size:clamp(14px,1.27vw,18px);line-height:1.4;margin-top:10px;max-width:47em}
+.atlas-launch{margin-top:14px;min-height:44px;white-space:nowrap}
+@media(min-width:701px){.hero-grid{align-items:center}}
+@media(max-width:700px){
+.atlas-feature{grid-template-columns:minmax(0,1fr) 36%;grid-template-areas:"heading map" "body body";gap:13px 12px;padding:18px 0 20px}
+.atlas-heading{padding-left:10px;border-left-width:3px;align-self:center}
+.atlas-heading h2{font-size:13px;letter-spacing:.7px;line-height:1.2}
+.atlas-tagline{font-size:clamp(14px,4.9vw,27px);letter-spacing:-.6px;margin-top:6px}
+.atlas-question{font-size:17px;line-height:1.28}
+.atlas-instructions{font-size:14px;line-height:1.35;margin-top:8px}
+.atlas-launch{margin-top:12px;width:100%;font-size:16px;min-height:44px}
+.hero{padding-top:22px}
+}
+
+/* Compact presentation: retain the complete photo; bring identification above it on mobile. */
+@media(min-width:701px){.atlas-feature{padding-block:clamp(20px,1.9vw,28px);row-gap:10px}.atlas-question{font-size:clamp(17px,1.65vw,24px)}.atlas-instructions{margin-top:8px}.atlas-launch{margin-top:12px}}
+@media(max-width:700px){.hero-grid{gap:0}.hero-copy{display:contents}.hero-identity{grid-row:1;margin-bottom:16px}.hero picture{grid-row:2}.hero-grid>.accent{margin:18px 0 12px}.hero-grid>.intro{margin:0}.hero-grid>.linkedin{margin-top:18px}.atlas-feature{padding-block:16px 18px;row-gap:11px}.atlas-launch{margin-top:10px}}
+@media(min-width:1001px){.atlas-question strong{display:block}}
+
+/* Approved Atlas explanation. */
+.atlas-explanation{font-size:clamp(14px,1.27vw,18px);line-height:1.4;margin-top:8px;max-width:47em}
+@media(max-width:700px){.atlas-explanation{font-size:14px;line-height:1.35}}
+
+/* Atlas title: single line on desktop, intentional two-line mobile heading. */
+@media(min-width:701px){.atlas-heading h2{font-size:clamp(15px,2.36vw,34px);letter-spacing:.55px;white-space:nowrap}}
+@media(max-width:700px){.atlas-heading h2{font-size:clamp(14px,4.6vw,24px);letter-spacing:.35px;line-height:1.15}.atlas-heading h2 span{display:block;white-space:nowrap}}

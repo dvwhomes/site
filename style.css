@@ -161,3 +161,9 @@ body { font-weight: 400; }
 .atlas-map-link{width:min(100%,74vh);max-width:920px}
 .atlas-map-link img{max-height:none}
 @media(max-width:700px){.atlas-map-link{width:100%}}
+
+/* Keep the primary action visible without scrolling, even on short laptops. */
+.atlas-feature{padding:clamp(20px,2vw,30px) 0}
+.atlas-map-link{margin:16px auto 0}
+.atlas-intro{margin-bottom:14px}
+@media(max-width:700px){.atlas-feature{padding:24px 0}.atlas-map-link{margin-top:14px}}

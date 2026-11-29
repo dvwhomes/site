@@ -156,3 +156,8 @@ body { font-weight: 400; }
 .nav-links .atlas-nav{font-weight:700;border-bottom:2px solid var(--orange)}
 .hero-copy>.accent{margin-top:16px}
 @media(max-width:700px){.atlas-feature{padding:24px 0}.atlas-intro{margin:10px auto 14px}.atlas-map-link{margin-bottom:12px}.atlas-map-link img{max-height:none}.atlas-feature .atlas-launch{width:100%}.atlas-access{font-size:12px}.nav-links .atlas-nav{border-bottom:0;color:var(--navy)}}
+
+/* Preserve the full v8.54 map aspect ratio, including the road attribution. */
+.atlas-map-link{width:min(100%,74vh);max-width:920px}
+.atlas-map-link img{max-height:none}
+@media(max-width:700px){.atlas-map-link{width:100%}}

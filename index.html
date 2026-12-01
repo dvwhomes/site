@@ -166,14 +166,15 @@
   .home-refinement #atlas .atlas-context-first {font-size:19px;padding-left:12px;border-left-width:4px;}
   .home-refinement #atlas .atlas-invitation .atlas-answer-tagline {font-size:clamp(24px,6.6vw,31px);}
 }
-/* Atlas creator credit: two centered lines, scaled to the existing emblem. */
+/* Atlas creator credit: centered close to the existing emblem, with a small line gap. */
 .home-refinement #atlas .atlas-creator-credit {
-  margin:-7px 0 -3px;
+  margin:-12px 0 -3px;
   text-align:center;
   color:#151515;
+  font-family:"Libre Franklin","Public Sans",Arial,sans-serif;
   font-size:clamp(13px,1.05vw,15px);
   font-weight:300;
-  line-height:1.3;
+  line-height:1.2;
 }
 .home-refinement #atlas .atlas-creator-credit .atlas-credit-name {
   display:block;
@@ -181,9 +182,22 @@
   font-weight:400;
   margin-top:3px;
 }
+/* Secondary launch link: match the navigation contact button proportions. */
+.home-refinement #atlas .atlas-visual .atlas-launch {
+  align-self:center;
+  width:auto;
+  max-width:100%;
+  font-family:"Libre Franklin","Public Sans",Arial,sans-serif;
+  font-size:clamp(14px,1.3vw,19px);
+  font-weight:700;
+  line-height:1.25;
+  min-height:40px;
+  padding:9px 15px;
+}
 @media(max-width:700px) {
   .home-refinement #atlas .atlas-creator-credit {font-size:14px;}
   .home-refinement #atlas .atlas-creator-credit .atlas-credit-name {font-size:16px;}
+  .home-refinement #atlas .atlas-visual .atlas-launch {font-size:16px;min-height:44px;}
 }
 </style>
 </head>
@@ -194,7 +208,7 @@
 <main id="main">
 <section class="atlas-feature wrap" id="atlas" aria-labelledby="atlas-title">
   <div class="atlas-body">
-    <h2 id="atlas-title" class="atlas-question">I saw a problem with the standard metro market data. <span>So I fixed it.</span></h2>
+    <h2 id="atlas-title" class="atlas-question">I noticed a problem with the<br>standard metro market data. <span>So I fixed it.</span></h2>
     <p class="atlas-explanation atlas-context atlas-context-first">Jordan Creek and Valley Junction are both in West Des Moines, but are they really the same real estate market?</p>
     <p class="atlas-explanation atlas-context">This problem exists throughout the metro. Grouping distinctly different neighborhoods together misses valuable market insights.</p>
     <p class="atlas-explanation atlas-creator"><strong>I designed and built the Metro Atlas from the ground up to change that.</strong></p>

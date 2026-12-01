@@ -102,6 +102,73 @@
 </script>
 
 
+<style>
+/* Homepage Atlas message hierarchy only — retain the approved layout and brand assets. */
+.home-refinement #atlas .atlas-question {
+  font-size:clamp(22px,2.1vw,29px);
+  font-weight:500;
+  line-height:1.24;
+}
+.home-refinement #atlas .atlas-question > span {
+  font-size:clamp(26px,2.45vw,34px);
+  font-weight:700;
+  margin-top:10px;
+}
+.home-refinement #atlas .atlas-context {
+  font-size:clamp(16px,1.45vw,20px);
+  color:#475a72;
+  font-weight:400;
+  line-height:1.45;
+  margin-top:8px;
+}
+.home-refinement #atlas .atlas-context-first {margin-top:16px;}
+.home-refinement #atlas .atlas-creator {
+  margin-top:20px;
+  color:#10306b;
+  font-size:clamp(21px,1.85vw,26px);
+  line-height:1.32;
+  font-weight:700;
+}
+.home-refinement #atlas .atlas-creator::before {
+  content:"";
+  display:block;
+  width:44px;
+  height:3px;
+  background:#F36C21;
+  margin-bottom:11px;
+}
+.home-refinement #atlas .atlas-benefit {
+  color:#10306b;
+  font-size:clamp(20px,1.85vw,26px);
+  line-height:1.25;
+  font-weight:500;
+  margin-top:17px;
+}
+.home-refinement #atlas .atlas-benefit > span {display:block;font-weight:700;}
+.home-refinement #atlas .atlas-access {
+  color:#475a72;
+  font-size:clamp(15px,1.25vw,18px);
+  line-height:1.4;
+  margin-top:12px;
+}
+.home-refinement #atlas .atlas-invitation {margin:7px 0 0;}
+.home-refinement #atlas .atlas-invitation .atlas-answer-tagline {
+  font-size:clamp(25px,3.2vw,39px);
+  font-weight:400;
+  line-height:1.18;
+  margin-top:0;
+  color:#F36C21;
+}
+@media(max-width:700px) {
+  .home-refinement #atlas .atlas-question {font-size:23px;}
+  .home-refinement #atlas .atlas-question > span {font-size:29px;}
+  .home-refinement #atlas .atlas-context {font-size:16px;}
+  .home-refinement #atlas .atlas-creator {font-size:22px;margin-top:17px;}
+  .home-refinement #atlas .atlas-benefit {font-size:21px;margin-top:15px;}
+  .home-refinement #atlas .atlas-access {font-size:15px;}
+  .home-refinement #atlas .atlas-invitation .atlas-answer-tagline {font-size:clamp(22px,6.8vw,34px);}
+}
+</style>
 </head>
 <body id="top" class="home-refinement hook-accent">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -111,12 +178,12 @@
 <section class="atlas-feature wrap" id="atlas" aria-labelledby="atlas-title">
   <div class="atlas-body">
     <h2 id="atlas-title" class="atlas-question">I saw a problem with the standard metro market data. <span>So I fixed it.</span></h2>
-    <p class="atlas-explanation" style="margin-top:16px">Jordan Creek and Valley Junction are both in West Des Moines, but are they really the same real estate market?</p>
-    <p class="atlas-explanation" style="margin-top:10px">This problem exists throughout the metro. Grouping distinctly different neighborhoods together misses valuable market insights.</p>
-    <p class="atlas-explanation" style="margin-top:12px"><strong>I designed and built the Metro Atlas from the ground up to change that.</strong></p>
-    <p class="atlas-explanation" style="margin-top:14px;font-size:clamp(19px,2vw,28px);font-weight:600">Understand your real estate market — one neighborhood at a time.</p>
-    <p class="atlas-explanation" style="margin-top:9px">Free to explore. No sign-up. No obligation.</p>
-    <p class="atlas-answer" style="margin:10px 0 0"><span class="atlas-answer-tagline" style="font-size:clamp(22px,6vw,42px)">So, let's find your place.</span></p>
+    <p class="atlas-explanation atlas-context atlas-context-first">Jordan Creek and Valley Junction are both in West Des Moines, but are they really the same real estate market?</p>
+    <p class="atlas-explanation atlas-context">This problem exists throughout the metro. Grouping distinctly different neighborhoods together misses valuable market insights.</p>
+    <p class="atlas-explanation atlas-creator"><strong>I designed and built the Metro Atlas from the ground up to change that.</strong></p>
+    <p class="atlas-explanation atlas-benefit">Understand your real estate market — <span>one neighborhood at a time.</span></p>
+    <p class="atlas-explanation atlas-access">Free to explore. No sign-up. No obligation.</p>
+    <p class="atlas-answer atlas-invitation"><span class="atlas-answer-tagline">So, let's find your place.</span></p>
   </div>
   <div class="atlas-visual"><a class="atlas-map" href="https://atlas.dvwhomes.com/" aria-label="Open The Metro Atlas"><svg class="atlas-emblem-adjusted" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1012 1012" width="1012" height="1012" role="img" aria-label="The Metro Atlas emblem"><defs><image id="dvwa-art" href="assets/the-metro-atlas.webp" x="0" y="0" width="1012" height="1012"/><clipPath id="dvwa-center"><circle cx="506" cy="506" r="375"/><rect x="132" y="434" width="748" height="144"/></clipPath><clipPath id="dvwa-point-0"><polygon points="873.00,365.12 1299.54,201.39 1299.54,810.61 873.00,646.88"/></clipPath><clipPath id="dvwa-point-1"><polygon points="865.12,665.89 1282.51,851.73 851.73,1282.51 665.89,865.12"/></clipPath><clipPath id="dvwa-point-2"><polygon points="646.88,873.00 810.61,1299.54 201.39,1299.54 365.12,873.00"/></clipPath><clipPath id="dvwa-point-3"><polygon points="346.11,865.12 160.27,1282.51 -270.51,851.73 146.88,665.89"/></clipPath><clipPath id="dvwa-point-4"><polygon points="139.00,646.88 -287.54,810.61 -287.54,201.39 139.00,365.12"/></clipPath><clipPath id="dvwa-point-5"><polygon points="146.88,346.11 -270.51,160.27 160.27,-270.51 346.11,146.88"/></clipPath><clipPath id="dvwa-point-6"><polygon points="365.12,139.00 201.39,-287.54 810.61,-287.54 646.88,139.00"/></clipPath><clipPath id="dvwa-point-7"><polygon points="665.89,146.88 851.73,-270.51 1282.51,160.27 865.12,346.11"/></clipPath></defs><g transform="translate(506 506) rotate(0) translate(367 0) scale(.75 1) translate(-367 0) rotate(-0) translate(-506 -506)"><g clip-path="url(#dvwa-point-0)"><use href="#dvwa-art"/></g></g><g transform="translate(506 506) rotate(45) translate(367 0) scale(.6375 1) translate(-367 0) rotate(-45) translate(-506 -506)"><g clip-path="url(#dvwa-point-1)"><use href="#dvwa-art"/></g></g><g transform="translate(506 506) rotate(90) translate(367 0) scale(.75 1) translate(-367 0) rotate(-90) translate(-506 -506)"><g clip-path="url(#dvwa-point-2)"><use href="#dvwa-art"/></g></g><g transform="translate(506 506) rotate(135) translate(367 0) scale(.6375 1) translate(-367 0) rotate(-135) translate(-506 -506)"><g clip-path="url(#dvwa-point-3)"><use href="#dvwa-art"/></g></g><g transform="translate(506 506) rotate(180) translate(367 0) scale(.75 1) translate(-367 0) rotate(-180) translate(-506 -506)"><g clip-path="url(#dvwa-point-4)"><use href="#dvwa-art"/></g></g><g transform="translate(506 506) rotate(225) translate(367 0) scale(.6375 1) translate(-367 0) rotate(-225) translate(-506 -506)"><g clip-path="url(#dvwa-point-5)"><use href="#dvwa-art"/></g></g><g transform="translate(506 506) rotate(270) translate(367 0) scale(.75 1) translate(-367 0) rotate(-270) translate(-506 -506)"><g clip-path="url(#dvwa-point-6)"><use href="#dvwa-art"/></g></g><g transform="translate(506 506) rotate(315) translate(367 0) scale(.6375 1) translate(-367 0) rotate(-315) translate(-506 -506)"><g clip-path="url(#dvwa-point-7)"><use href="#dvwa-art"/></g></g><g clip-path="url(#dvwa-center)"><use href="#dvwa-art"/></g></svg></a><a class="button contact-button atlas-launch" href="https://atlas.dvwhomes.com/">Explore the Atlas <span aria-hidden="true">↗</span></a></div>
 </section>

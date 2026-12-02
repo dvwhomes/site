@@ -677,18 +677,23 @@ body {line-height:1.48;}
    website. Earlier layout, artwork, color and spacing rules remain intact.
    Adjust the tokens here rather than enlarging individual text elements. */
 body#top:is(.home-refinement,.services-refinement), body:has(> main.secondary) {
-  --dvw-type-display:38px;
-  --dvw-type-section:30px;
-  --dvw-type-subhead:24px;
-  --dvw-type-body:21px;
-  --dvw-type-card:18px;
-  --dvw-type-action:19px;
+  --dvw-type-display:36px;
+  --dvw-type-section:27px;
+  --dvw-type-subhead:22px;
+  --dvw-type-body:19px;
+  --dvw-type-card:17px;
+  --dvw-type-action:16px;
+  --dvw-type-nav:16px;
+  --dvw-type-link:15px;
+  --dvw-type-about-name:25px;
+  --dvw-type-example:23px;
+  --dvw-type-credit-name:20px;
   --dvw-type-support:17px;
   --dvw-type-note:14px;
   --dvw-type-legal:13px;
-  --dvw-type-masthead:26px;
-  --dvw-type-masthead-detail:17px;
-  --dvw-type-response:29px;
+  --dvw-type-masthead:21px;
+  --dvw-type-masthead-detail:14px;
+  --dvw-type-response:27px;
   --dvw-type-invitation:32px;
   font-family:"Libre Franklin","Public Sans",Arial,sans-serif;
   font-size:var(--dvw-type-body);
@@ -696,17 +701,22 @@ body#top:is(.home-refinement,.services-refinement), body:has(> main.secondary) {
 }
 @media(min-width:701px) and (max-width:1100px) {
   body#top:is(.home-refinement,.services-refinement), body:has(> main.secondary) {
-    --dvw-type-display:clamp(26px,3.2vw,35px);
-    --dvw-type-section:26px;
+    --dvw-type-display:clamp(26px,3.2vw,33px);
+    --dvw-type-section:25px;
     --dvw-type-subhead:21px;
     --dvw-type-body:18px;
     --dvw-type-card:16px;
     --dvw-type-action:16px;
+    --dvw-type-nav:clamp(13px,1.5vw,16px);
+    --dvw-type-link:15px;
+    --dvw-type-about-name:23px;
+    --dvw-type-example:21px;
+    --dvw-type-credit-name:18px;
     --dvw-type-support:15px;
     --dvw-type-note:13px;
     --dvw-type-legal:12px;
-    --dvw-type-masthead:clamp(17px,2.1vw,24px);
-    --dvw-type-masthead-detail:clamp(11px,1.3vw,15px);
+    --dvw-type-masthead:clamp(17px,1.9vw,20px);
+    --dvw-type-masthead-detail:clamp(11px,1.3vw,13px);
     --dvw-type-response:25px;
     --dvw-type-invitation:28px;
   }
@@ -719,16 +729,34 @@ body#top:is(.home-refinement,.services-refinement), body:has(> main.secondary) {
     --dvw-type-body:17px;
     --dvw-type-card:16px;
     --dvw-type-action:16px;
+    --dvw-type-nav:16px;
+    --dvw-type-link:15px;
+    --dvw-type-about-name:23px;
+    --dvw-type-example:20px;
+    --dvw-type-credit-name:17px;
     --dvw-type-support:15px;
     --dvw-type-note:13px;
     --dvw-type-legal:12px;
-    --dvw-type-masthead:clamp(17px,5vw,22px);
-    --dvw-type-masthead-detail:clamp(12px,3.3vw,14px);
+    --dvw-type-masthead:clamp(17px,4.8vw,19px);
+    --dvw-type-masthead-detail:clamp(12px,3.3vw,13px);
     --dvw-type-response:24px;
     --dvw-type-invitation:28px;
   }
 }
-/* Shared masthead and navigation: identity is subordinate to the content. */
+/* Shared masthead and navigation: identity is subordinate to the content.
+   Approved desktop letterhead: identity on left, existing logo lockup on right.
+   Keep the existing stacked, centered mobile arrangement. */
+@media(min-width:701px) {
+  body#top:is(.home-refinement,.services-refinement) .site-header .header-inner .masthead-identity {
+    order:-1;align-items:flex-start;text-align:left;justify-content:center;
+  }
+  body#top:is(.home-refinement,.services-refinement) .site-header .header-inner>a {
+    flex:none;
+  }
+  body#top:is(.home-refinement,.services-refinement) .site-header .masthead-identity .identity-primary {
+    white-space:normal;
+  }
+}
 body#top .site-header .masthead-identity .identity-primary {
   font-size:var(--dvw-type-masthead);line-height:1.2;
 }
@@ -738,7 +766,9 @@ body#top .site-header .masthead-identity .identity-primary :is(.masthead-name,.i
 body#top .site-header .masthead-identity .identity-business {
   font-size:var(--dvw-type-masthead-detail);line-height:1.35;
 }
-body#top .nav-band .nav-links>a,
+body#top .nav-band .nav-links>a {
+  font-size:var(--dvw-type-nav);line-height:1.25;
+}
 body#top .nav-band .nav-links .contact-button {
   font-size:var(--dvw-type-action);line-height:1.25;
 }
@@ -754,7 +784,7 @@ body#top.home-refinement #atlas :is(.atlas-context,.atlas-creator,.atlas-benefit
   font-size:var(--dvw-type-body);
 }
 body#top.home-refinement #atlas .atlas-context-first {
-  font-size:var(--dvw-type-subhead);
+  font-size:var(--dvw-type-example);
 }
 body#top.home-refinement #atlas .atlas-invitation .atlas-answer-tagline {
   font-size:var(--dvw-type-invitation);
@@ -763,7 +793,7 @@ body#top.home-refinement #atlas .atlas-creator-credit {
   font-size:var(--dvw-type-support);
 }
 body#top.home-refinement #atlas .atlas-creator-credit .atlas-credit-name {
-  font-size:calc(var(--dvw-type-body) - 1px);
+  font-size:var(--dvw-type-credit-name);
 }
 body#top.home-refinement #atlas .atlas-visual .atlas-launch {
   font-size:var(--dvw-type-action);
@@ -771,7 +801,7 @@ body#top.home-refinement #atlas .atlas-visual .atlas-launch {
 /* Common content headings and paragraphs. */
 body#top :is(.section-heading) {font-size:var(--dvw-type-section);line-height:1.25;}
 body#top.home-refinement .career :is(strong,span) {font-size:var(--dvw-type-section);line-height:1.3;}
-body#top.home-refinement .hero-identity h1 {font-size:var(--dvw-type-section);line-height:1.25;}
+body#top.home-refinement .hero-identity h1 {font-size:var(--dvw-type-about-name);line-height:1.25;}
 body#top.home-refinement .hero-identity h1 :is(.identity-comma,.identity-realtor) {font-size:inherit;}
 body#top.home-refinement .hero-identity :is(.identity-business,.identity-license) {font-size:var(--dvw-type-support);}
 body#top.home-refinement :is(.intro,.principle p,.broker-grid p,.connect-grid p) {
@@ -792,10 +822,10 @@ body#top.home-refinement :is(.credential-grid p,.credential-grid .pmp,.role-grid
 }
 body#top.home-refinement .broker-mark>span:first-child {font-size:var(--dvw-type-subhead);}
 body#top.home-refinement .broker-grid .source-note {font-size:var(--dvw-type-note);}
-body#top.home-refinement :is(.about-social a,.contact-methods a) {font-size:var(--dvw-type-action);}
+body#top.home-refinement :is(.about-social a,.contact-methods a) {font-size:var(--dvw-type-link);}
 body#top.home-refinement .about-social .social-icon {
-  width:calc(var(--dvw-type-action) + 6px);height:calc(var(--dvw-type-action) + 6px);
-  font-size:calc(var(--dvw-type-action) + 2px);
+  width:calc(var(--dvw-type-link) + 6px);height:calc(var(--dvw-type-link) + 6px);
+  font-size:calc(var(--dvw-type-link) + 2px);
 }
 body#top.home-refinement .connect-grid form p {font-size:var(--dvw-type-card);}
 body#top.home-refinement .connect label {font-size:var(--dvw-type-support);}
@@ -807,8 +837,8 @@ body#top .site-footer .footer-contact .identity-primary {
   font-size:var(--dvw-type-subhead);line-height:1.3;
 }
 body#top .site-footer .footer-contact .identity-business {font-size:var(--dvw-type-support);line-height:1.4;}
-body#top .site-footer .footer-contact :is(.footer-method,.contact-methods a) {font-size:var(--dvw-type-support);}
-body#top .site-footer .footer-action-row .social-links a {font-size:var(--dvw-type-support);}
+body#top .site-footer .footer-contact :is(.footer-method,.contact-methods a) {font-size:var(--dvw-type-link);}
+body#top .site-footer .footer-action-row .social-links a {font-size:var(--dvw-type-link);}
 body#top .site-footer :is(.footer-legal p,.disclaimer) {font-size:var(--dvw-type-legal);line-height:1.5;}
 /* Simple secondary FAQ and market-analysis pages; separate campaign landing
    pages retain their independent approved typography and layout. */

@@ -852,7 +852,7 @@ body:has(> main.secondary) > main.secondary .button {font-size:var(--dvw-type-ac
  /* END DVW TYPOGRAPHY STANDARD */
 
 /* Homepage Atlas closing alignment — spacing only, no size or type changes. */
-body#top.home-refinement #atlas {padding-bottom:22px;}
+body#top.home-refinement #atlas {padding-top:22px;padding-bottom:22px;}
 body#top.home-refinement #about {padding-top:24px;}
 @media(min-width:701px) {
   body#top.home-refinement #atlas .atlas-body,

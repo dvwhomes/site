@@ -672,3 +672,151 @@ body {line-height:1.48;}
 :is(.home-refinement,.services-refinement) .site-footer .footer-action-row .contact-methods {max-width:100%;}
 
 /* END DVW COMPACT FOOTER V7 */
+
+/* DVW TYPOGRAPHY STANDARD — authoritative responsive scale for the primary
+   website. Earlier layout, artwork, color and spacing rules remain intact.
+   Adjust the tokens here rather than enlarging individual text elements. */
+body#top:is(.home-refinement,.services-refinement), body:has(> main.secondary) {
+  --dvw-type-display:38px;
+  --dvw-type-section:30px;
+  --dvw-type-subhead:24px;
+  --dvw-type-body:21px;
+  --dvw-type-card:18px;
+  --dvw-type-action:19px;
+  --dvw-type-support:17px;
+  --dvw-type-note:14px;
+  --dvw-type-legal:13px;
+  --dvw-type-masthead:26px;
+  --dvw-type-masthead-detail:17px;
+  --dvw-type-response:29px;
+  --dvw-type-invitation:32px;
+  font-family:"Libre Franklin","Public Sans",Arial,sans-serif;
+  font-size:var(--dvw-type-body);
+  line-height:1.45;
+}
+@media(min-width:701px) and (max-width:1100px) {
+  body#top:is(.home-refinement,.services-refinement), body:has(> main.secondary) {
+    --dvw-type-display:clamp(26px,3.2vw,35px);
+    --dvw-type-section:26px;
+    --dvw-type-subhead:21px;
+    --dvw-type-body:18px;
+    --dvw-type-card:16px;
+    --dvw-type-action:16px;
+    --dvw-type-support:15px;
+    --dvw-type-note:13px;
+    --dvw-type-legal:12px;
+    --dvw-type-masthead:clamp(17px,2.1vw,24px);
+    --dvw-type-masthead-detail:clamp(11px,1.3vw,15px);
+    --dvw-type-response:25px;
+    --dvw-type-invitation:28px;
+  }
+}
+@media(max-width:700px) {
+  body#top:is(.home-refinement,.services-refinement), body:has(> main.secondary) {
+    --dvw-type-display:30px;
+    --dvw-type-section:24px;
+    --dvw-type-subhead:21px;
+    --dvw-type-body:17px;
+    --dvw-type-card:16px;
+    --dvw-type-action:16px;
+    --dvw-type-support:15px;
+    --dvw-type-note:13px;
+    --dvw-type-legal:12px;
+    --dvw-type-masthead:clamp(17px,5vw,22px);
+    --dvw-type-masthead-detail:clamp(12px,3.3vw,14px);
+    --dvw-type-response:24px;
+    --dvw-type-invitation:28px;
+  }
+}
+/* Shared masthead and navigation: identity is subordinate to the content. */
+body#top .site-header .masthead-identity .identity-primary {
+  font-size:var(--dvw-type-masthead);line-height:1.2;
+}
+body#top .site-header .masthead-identity .identity-primary :is(.masthead-name,.identity-role,.identity-comma) {
+  font-size:inherit;line-height:inherit;
+}
+body#top .site-header .masthead-identity .identity-business {
+  font-size:var(--dvw-type-masthead-detail);line-height:1.35;
+}
+body#top .nav-band .nav-links>a,
+body#top .nav-band .nav-links .contact-button {
+  font-size:var(--dvw-type-action);line-height:1.25;
+}
+body#top :is(.button,.menu-toggle) {font-size:var(--dvw-type-action);line-height:1.25;}
+/* Homepage opening: retain the approved visual hierarchy and exact copy. */
+body#top.home-refinement #atlas .atlas-question {
+  font-size:var(--dvw-type-display);
+}
+body#top.home-refinement #atlas .atlas-question > span {
+  font-size:var(--dvw-type-response);
+}
+body#top.home-refinement #atlas :is(.atlas-context,.atlas-creator,.atlas-benefit,.atlas-access) {
+  font-size:var(--dvw-type-body);
+}
+body#top.home-refinement #atlas .atlas-context-first {
+  font-size:var(--dvw-type-subhead);
+}
+body#top.home-refinement #atlas .atlas-invitation .atlas-answer-tagline {
+  font-size:var(--dvw-type-invitation);
+}
+body#top.home-refinement #atlas .atlas-creator-credit {
+  font-size:var(--dvw-type-support);
+}
+body#top.home-refinement #atlas .atlas-creator-credit .atlas-credit-name {
+  font-size:calc(var(--dvw-type-body) - 1px);
+}
+body#top.home-refinement #atlas .atlas-visual .atlas-launch {
+  font-size:var(--dvw-type-action);
+}
+/* Common content headings and paragraphs. */
+body#top :is(.section-heading) {font-size:var(--dvw-type-section);line-height:1.25;}
+body#top.home-refinement .career :is(strong,span) {font-size:var(--dvw-type-section);line-height:1.3;}
+body#top.home-refinement .hero-identity h1 {font-size:var(--dvw-type-section);line-height:1.25;}
+body#top.home-refinement .hero-identity h1 :is(.identity-comma,.identity-realtor) {font-size:inherit;}
+body#top.home-refinement .hero-identity :is(.identity-business,.identity-license) {font-size:var(--dvw-type-support);}
+body#top.home-refinement :is(.intro,.principle p,.broker-grid p,.connect-grid p) {
+  font-size:var(--dvw-type-body);line-height:1.45;
+}
+body#top.home-refinement :is(.principle h3,.broker-grid h3,.connect-grid h3,.message-form h3,.direct-contact h2),
+body#top.services-refinement :is(.service-grid h3,.service-next h2) {
+  font-size:var(--dvw-type-subhead);line-height:1.3;
+}
+body#top.services-refinement :is(.service-intro,.service-grid ul,.service-grid p,.service-next p) {
+  font-size:var(--dvw-type-body);line-height:1.45;
+}
+body#top.home-refinement :is(.credential-grid h3,.credential-grid .degree,.role-grid h4) {
+  font-size:calc(var(--dvw-type-card) + 2px);line-height:1.3;
+}
+body#top.home-refinement :is(.credential-grid p,.credential-grid .pmp,.role-grid p,.role-grid ul,.principle .roles-closing) {
+  font-size:var(--dvw-type-card);line-height:1.45;
+}
+body#top.home-refinement .broker-mark>span:first-child {font-size:var(--dvw-type-subhead);}
+body#top.home-refinement .broker-grid .source-note {font-size:var(--dvw-type-note);}
+body#top.home-refinement :is(.about-social a,.contact-methods a) {font-size:var(--dvw-type-action);}
+body#top.home-refinement .about-social .social-icon {
+  width:calc(var(--dvw-type-action) + 6px);height:calc(var(--dvw-type-action) + 6px);
+  font-size:calc(var(--dvw-type-action) + 2px);
+}
+body#top.home-refinement .connect-grid form p {font-size:var(--dvw-type-card);}
+body#top.home-refinement .connect label {font-size:var(--dvw-type-support);}
+body#top.home-refinement .connect :is(input,textarea) {font-size:var(--dvw-type-card);}
+body#top.home-refinement .connect form .button {font-size:var(--dvw-type-action);}
+body#top.home-refinement .connect .small {font-size:var(--dvw-type-note);}
+/* Footer identity and legal lines share the same restrained scale. */
+body#top .site-footer .footer-contact .identity-primary {
+  font-size:var(--dvw-type-subhead);line-height:1.3;
+}
+body#top .site-footer .footer-contact .identity-business {font-size:var(--dvw-type-support);line-height:1.4;}
+body#top .site-footer .footer-contact :is(.footer-method,.contact-methods a) {font-size:var(--dvw-type-support);}
+body#top .site-footer .footer-action-row .social-links a {font-size:var(--dvw-type-support);}
+body#top .site-footer :is(.footer-legal p,.disclaimer) {font-size:var(--dvw-type-legal);line-height:1.5;}
+/* Simple secondary FAQ and market-analysis pages; separate campaign landing
+   pages retain their independent approved typography and layout. */
+body:has(> main.secondary) > main.secondary :is(h1,h2) {font-size:var(--dvw-type-section);line-height:1.25;}
+body:has(> main.secondary) > main.secondary :is(p,summary) {font-size:var(--dvw-type-body);line-height:1.45;}
+body:has(> main.secondary) > main.secondary .button {font-size:var(--dvw-type-action);line-height:1.25;}
+@media(max-width:380px) {
+  body#top.home-refinement #atlas .atlas-question {font-size:27px;}
+  body#top.home-refinement #atlas .atlas-invitation .atlas-answer-tagline {font-size:26px;}
+}
+ /* END DVW TYPOGRAPHY STANDARD */

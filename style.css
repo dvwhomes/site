@@ -850,3 +850,17 @@ body:has(> main.secondary) > main.secondary .button {font-size:var(--dvw-type-ac
   body#top.home-refinement #atlas .atlas-invitation .atlas-answer-tagline {font-size:26px;}
 }
  /* END DVW TYPOGRAPHY STANDARD */
+
+/* Homepage Atlas closing alignment — spacing only, no size or type changes. */
+body#top.home-refinement #atlas {padding-bottom:22px;}
+body#top.home-refinement #about {padding-top:24px;}
+@media(min-width:701px) {
+  body#top.home-refinement #atlas .atlas-body,
+  body#top.home-refinement #atlas .atlas-visual {align-self:end;}
+  /* Compensate for the small gap below the visible italic glyphs. */
+  body#top.home-refinement #atlas .atlas-invitation {margin-bottom:-3px;}
+}
+@media(max-width:700px) {
+  body#top.home-refinement #atlas {padding-bottom:20px;}
+  body#top.home-refinement #about {padding-top:22px;}
+}

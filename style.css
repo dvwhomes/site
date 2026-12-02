@@ -851,25 +851,16 @@ body:has(> main.secondary) > main.secondary .button {font-size:var(--dvw-type-ac
 }
  /* END DVW TYPOGRAPHY STANDARD */
 
-/* Homepage Atlas alignment — spacing only, no size or type changes. */
-body#top.home-refinement #atlas {padding-top:22px;padding-bottom:22px;}
+/* Homepage Atlas closing alignment — spacing only, no size or type changes. */
+body#top.home-refinement #atlas {padding-bottom:22px;}
 body#top.home-refinement #about {padding-top:24px;}
 @media(min-width:701px) {
-  /* Align the top and bottom of both columns; distribute spare space
-     through the copy rather than leaving a blank area above it. */
   body#top.home-refinement #atlas .atlas-body,
-  body#top.home-refinement #atlas .atlas-visual {align-self:stretch;}
-  body#top.home-refinement #atlas .atlas-body {
-    display:flex;flex-direction:column;justify-content:space-between;
-  }
-  body#top.home-refinement #atlas .atlas-body>*,
-  body#top.home-refinement #atlas .atlas-visual>* {flex-shrink:0;}
-  body#top.home-refinement #atlas .atlas-visual .atlas-map {margin-block:0;}
-  body#top.home-refinement #atlas .atlas-visual .atlas-launch {margin-top:auto;}
-  /* Preserve the optical bottom alignment of the italic tagline. */
+  body#top.home-refinement #atlas .atlas-visual {align-self:end;}
+  /* Compensate for the small gap below the visible italic glyphs. */
   body#top.home-refinement #atlas .atlas-invitation {margin-bottom:-3px;}
 }
 @media(max-width:700px) {
-  body#top.home-refinement #atlas {padding-top:20px;padding-bottom:20px;}
+  body#top.home-refinement #atlas {padding-bottom:20px;}
   body#top.home-refinement #about {padding-top:22px;}
 }

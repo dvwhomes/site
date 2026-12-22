@@ -200,24 +200,96 @@
   .home-refinement #atlas .atlas-visual .atlas-launch {font-size:16px;min-height:44px;}
 }
 </style>
+<style>
+/* DVW Homes — approved Metro Atlas homepage layout */
+
+body#top.home-refinement #atlas.ma-new {
+  display:grid;grid-template-areas:none;align-items:center;
+  font-family:"Libre Franklin","Public Sans",Arial,sans-serif;
+  color:#10306b;padding:15px 0;border-bottom:1px solid var(--line);
+  gap:12px 32px;min-height:0;
+}
+#atlas.ma-new > * {min-width:0;}
+#atlas.ma-new .ma-heading {grid-area:heading;text-align:left;align-self:end;}
+#atlas.ma-new h2 {font-size:clamp(28px,3vw,40px);line-height:1.1;letter-spacing:-.025em;font-weight:700;color:#10306b;margin:0;}
+#atlas.ma-new .ma-features {font-size:16px;font-weight:600;line-height:1.45;color:#344f81;margin:5px 0 0;}
+#atlas.ma-new .ma-story {grid-area:story;text-align:left;}
+#atlas.ma-new .ma-hook {font-size:clamp(20px,1.8vw,25px);font-weight:500;line-height:1.25;margin:0;color:#10306b;letter-spacing:-.014em;}
+#atlas.ma-new .ma-hook strong {font-weight:700;color:#10306b;}
+#atlas.ma-new .ma-value {font-size:18px;line-height:1.35;margin:6px 0 0;color:#151515;}
+#atlas.ma-new .ma-tagline {font-size:24px;font-weight:400;font-style:italic;line-height:1.22;color:#d45e1f;margin:7px 0 0;}
+#atlas.ma-new .ma-action {grid-area:action;display:flex;align-items:center;gap:7px 16px;flex-wrap:wrap;align-self:start;}
+#atlas.ma-new .ma-launch {font-size:16px;line-height:1.25;min-height:44px;padding:10px 17px;white-space:nowrap;margin:0;}
+#atlas.ma-new .ma-access {font-size:15px;line-height:1.35;font-weight:500;color:#151515;margin:0;}
+#atlas.ma-new .ma-emblem {grid-area:emblem;align-self:center;display:flex;flex-direction:column;align-items:center;gap:1px;}
+#atlas.ma-new .ma-logo-link {width:190px;max-width:100%;display:block;text-decoration:none;}
+#atlas.ma-new .ma-logo-link svg {display:block;width:100%;height:auto;}
+#atlas.ma-new .ma-credit {margin:0;color:#333;font-weight:400;text-align:center;font-size:12px;line-height:1.25;}
+#atlas.ma-new .ma-credit span {display:block;margin-top:2px;font-size:13px;font-weight:500;}
+@media(max-width:700px){
+  body#top.home-refinement #atlas.ma-new {padding:16px 0;gap:12px 14px;}
+  #atlas.ma-new h2 {font-size:30px;}
+  #atlas.ma-new .ma-features {font-size:14px;line-height:1.35;}
+  #atlas.ma-new .ma-hook {font-size:20px;}
+  #atlas.ma-new .ma-value {font-size:16px;}
+  #atlas.ma-new .ma-tagline {font-size:21px;}
+  #atlas.ma-new .ma-logo-link {width:132px;}
+  #atlas.ma-new .ma-credit {font-size:11px;}
+  #atlas.ma-new .ma-credit span {font-size:12px;}
+  #atlas.ma-new .ma-launch {font-size:15px;padding:9px 12px;}
+  #atlas.ma-new .ma-access {font-size:14px;}
+}
+@media(max-width:360px){
+  #atlas.ma-new .ma-features {font-size:13px;}
+  #atlas.ma-new .ma-hook {font-size:19px;}
+  #atlas.ma-new .ma-value {font-size:15px;}
+  #atlas.ma-new .ma-tagline {font-size:19px;}
+  #atlas.ma-new .ma-logo-link {width:116px;}
+}
+
+body#top.home-refinement #atlas.ma-a {grid-template-columns:minmax(0,1fr) 275px;grid-template-areas:"heading emblem" "story emblem" "action emblem";gap:8px 34px;}
+/* Scale correction: preserve existing masthead geometry and Atlas grid. */
+body#top.home-refinement:has(#atlas.ma-a) .site-header .masthead-identity .identity-primary{font-size:28px;}
+body#top.home-refinement:has(#atlas.ma-a) .site-header .masthead-identity .identity-primary .identity-role{font-size:22px;}
+#atlas.ma-a h2{font-size:32px;}
+@media(min-width:701px){body#top.home-refinement #atlas.ma-a{padding-block:10px;}}
+#atlas.ma-a .ma-features {font-size:22px;line-height:1.3;}
+#atlas.ma-a .ma-features span{display:inline-block;white-space:nowrap;}
+@media(max-width:1100px){body#top.home-refinement:has(#atlas.ma-a) .site-header .masthead-identity .identity-primary{font-size:24px;}body#top.home-refinement:has(#atlas.ma-a) .site-header .masthead-identity .identity-primary .identity-role{font-size:19px;}#atlas.ma-a h2{font-size:30px;}#atlas.ma-a .ma-features{font-size:19px;}}
+#atlas.ma-a .ma-hook{font-size:clamp(20px,1.8vw,22px);}
+#atlas.ma-a .ma-credit{font-size:14px;}
+#atlas.ma-a .ma-credit span{font-size:15px;}
+#atlas.ma-a .ma-story {padding:0 0 0 14px;border-left:4px solid #f58242;}
+#atlas.ma-a .ma-tagline {display:inline-block;margin:9px 0 0;}
+#atlas.ma-a .ma-emblem {border-left:1px solid #dce2ec;padding-left:14px;}
+@media(min-width:1101px){#atlas.ma-a .ma-logo-link {width:235px;}}
+@media(max-width:900px) and (min-width:701px){body#top.home-refinement #atlas.ma-a {grid-template-columns:minmax(0,1fr) 190px;gap:12px 20px;}#atlas.ma-a .ma-emblem{padding-left:12px;}}
+@media(max-width:700px){
+ body#top.home-refinement #atlas.ma-a {grid-template-columns:minmax(0,1fr) minmax(105px,41%);grid-template-areas:"heading emblem" "story story" "action action";gap:12px 14px;}
+ #atlas.ma-a .ma-emblem{padding-left:0;border-left:0;}
+ #atlas.ma-a .ma-heading{align-self:center;}
+ body#top.home-refinement:has(#atlas.ma-a) .site-header .masthead-identity .identity-primary{font-size:22px;}
+ #atlas.ma-a .ma-heading h2{font-size:25px;}
+ body#top.home-refinement:has(#atlas.ma-a) .site-header .masthead-identity .identity-primary .identity-role{font-size:17px;}
+ #atlas.ma-a .ma-features{font-size:17px;line-height:1.35;}
+ #atlas.ma-a .ma-logo-link{width:145px;}
+ #atlas.ma-a .ma-hook{font-size:20px;}
+ #atlas.ma-a .ma-credit{font-size:12px;}
+ #atlas.ma-a .ma-credit span{font-size:13px;}
+ #atlas.ma-a .ma-story{padding-left:10px;border-left-width:3px;}
+ #atlas.ma-a .ma-hook strong{display:inline;}
+ #atlas.ma-a .ma-action{gap:7px 12px;}
+}
+
+@media(max-width:360px){#atlas.ma-a .ma-heading h2{font-size:23px;}#atlas.ma-a .ma-features{font-size:15px;}#atlas.ma-a .ma-hook{font-size:19px;}#atlas.ma-a .ma-credit{font-size:11px;}#atlas.ma-a .ma-credit span{font-size:12px;}body#top.home-refinement:has(#atlas.ma-a) .site-header .masthead-identity .identity-primary{font-size:20px;}body#top.home-refinement:has(#atlas.ma-a) .site-header .masthead-identity .identity-primary .identity-role{font-size:16px;}}
+</style>
 </head>
 <body id="top" class="home-refinement hook-accent">
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header"><div class="wrap header-inner"><a href="#top" aria-label="DVW Homes home"><span class="logo-lockup"><img class="dvw-logo" src="assets/dvw-only-logo.svg" alt="DVW Homes"><span class="logo-divider"></span><img class="real-logo" src="assets/real-broker-logo-white.png" alt="Real Broker, LLC"></span></a><div class="masthead-identity"><div class="identity-primary"><span class="masthead-name">Dustin VandeWeerd<span class="identity-comma">,</span></span> <span class="identity-role">REALTOR®</span></div><div class="identity-business">Des Moines Metro · DVW Homes · Real Broker, LLC</div></div></div></header>
 <div class="nav-band"><nav class="wrap" aria-label="Primary"><button class="menu-toggle" aria-expanded="false" aria-controls="primary-links">Menu <span aria-hidden="true">☰</span></button><div id="primary-links" class="nav-links"><a class="atlas-nav" href="#atlas"><span>The</span> <strong>Metro Atlas</strong></a><a href="#about">About</a><a href="services/">Services &amp; Value</a><a href="faq/">FAQ</a><a class="button contact-button" href="#contact">Contact Dustin</a></div></nav></div>
 <main id="main">
-<section class="atlas-feature wrap" id="atlas" aria-labelledby="atlas-title">
-  <div class="atlas-body">
-    <h2 id="atlas-title" class="atlas-question">I noticed a problem with the<br>standard metro market data. <span>So I fixed it.</span></h2>
-    <p class="atlas-explanation atlas-context atlas-context-first">Jordan Creek and Valley Junction are both in West Des Moines, but are they really the same real estate market?</p>
-    <p class="atlas-explanation atlas-context">This problem exists throughout the metro. Grouping distinctly different neighborhoods together misses valuable market insights.</p>
-    <p class="atlas-explanation atlas-creator"><strong>I designed and built the Metro Atlas from the ground up to change that.</strong></p>
-    <p class="atlas-explanation atlas-benefit">Understand your real estate market — <span>one neighborhood at a time.</span></p>
-    <p class="atlas-explanation atlas-access">Free to explore. No sign-up. No obligation.</p>
-    <p class="atlas-answer atlas-invitation"><span class="atlas-answer-tagline">Let’s find your place.</span></p>
-  </div>
-  <div class="atlas-visual"><a class="atlas-map" href="https://atlas.dvwhomes.com/" aria-label="Open The Metro Atlas"><svg class="atlas-emblem-adjusted" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1012 1012" width="1012" height="1012" role="img" aria-label="The Metro Atlas emblem"><defs><image id="dvwa-art" href="assets/the-metro-atlas.webp" x="0" y="0" width="1012" height="1012"/><clipPath id="dvwa-center"><circle cx="506" cy="506" r="375"/><rect x="132" y="434" width="748" height="144"/></clipPath><clipPath id="dvwa-point-0"><polygon points="873.00,365.12 1299.54,201.39 1299.54,810.61 873.00,646.88"/></clipPath><clipPath id="dvwa-point-1"><polygon points="865.12,665.89 1282.51,851.73 851.73,1282.51 665.89,865.12"/></clipPath><clipPath id="dvwa-point-2"><polygon points="646.88,873.00 810.61,1299.54 201.39,1299.54 365.12,873.00"/></clipPath><clipPath id="dvwa-point-3"><polygon points="346.11,865.12 160.27,1282.51 -270.51,851.73 146.88,665.89"/></clipPath><clipPath id="dvwa-point-4"><polygon points="139.00,646.88 -287.54,810.61 -287.54,201.39 139.00,365.12"/></clipPath><clipPath id="dvwa-point-5"><polygon points="146.88,346.11 -270.51,160.27 160.27,-270.51 346.11,146.88"/></clipPath><clipPath id="dvwa-point-6"><polygon points="365.12,139.00 201.39,-287.54 810.61,-287.54 646.88,139.00"/></clipPath><clipPath id="dvwa-point-7"><polygon points="665.89,146.88 851.73,-270.51 1282.51,160.27 865.12,346.11"/></clipPath></defs><g transform="translate(506 506) rotate(0) translate(367 0) scale(.75 1) translate(-367 0) rotate(-0) translate(-506 -506)"><g clip-path="url(#dvwa-point-0)"><use href="#dvwa-art"/></g></g><g transform="translate(506 506) rotate(45) translate(367 0) scale(.6375 1) translate(-367 0) rotate(-45) translate(-506 -506)"><g clip-path="url(#dvwa-point-1)"><use href="#dvwa-art"/></g></g><g transform="translate(506 506) rotate(90) translate(367 0) scale(.75 1) translate(-367 0) rotate(-90) translate(-506 -506)"><g clip-path="url(#dvwa-point-2)"><use href="#dvwa-art"/></g></g><g transform="translate(506 506) rotate(135) translate(367 0) scale(.6375 1) translate(-367 0) rotate(-135) translate(-506 -506)"><g clip-path="url(#dvwa-point-3)"><use href="#dvwa-art"/></g></g><g transform="translate(506 506) rotate(180) translate(367 0) scale(.75 1) translate(-367 0) rotate(-180) translate(-506 -506)"><g clip-path="url(#dvwa-point-4)"><use href="#dvwa-art"/></g></g><g transform="translate(506 506) rotate(225) translate(367 0) scale(.6375 1) translate(-367 0) rotate(-225) translate(-506 -506)"><g clip-path="url(#dvwa-point-5)"><use href="#dvwa-art"/></g></g><g transform="translate(506 506) rotate(270) translate(367 0) scale(.75 1) translate(-367 0) rotate(-270) translate(-506 -506)"><g clip-path="url(#dvwa-point-6)"><use href="#dvwa-art"/></g></g><g transform="translate(506 506) rotate(315) translate(367 0) scale(.6375 1) translate(-367 0) rotate(-315) translate(-506 -506)"><g clip-path="url(#dvwa-point-7)"><use href="#dvwa-art"/></g></g><g clip-path="url(#dvwa-center)"><use href="#dvwa-art"/></g></svg></a><p class="atlas-creator-credit">Design &amp; Development by<span class="atlas-credit-name">Dustin VandeWeerd · DVW Homes</span></p><a class="button contact-button atlas-launch" href="https://atlas.dvwhomes.com/">Explore the Atlas <span aria-hidden="true">↗</span></a></div>
-</section>
+<section class="atlas-feature wrap ma-new ma-a" id="atlas" aria-labelledby="atlas-title"><div class="ma-heading"><h2 id="atlas-title">The Metro Atlas</h2><p class="ma-features"><span>Interactive Map ·</span> <span>Search by Address ·</span> <span>Filter by Price</span></p></div><div class="ma-story"><p class="ma-hook">Looking at the Des Moines housing market? <strong>Look a little closer.</strong></p><p class="ma-value">Neighborhood-level real estate data at your fingertips.</p><p class="ma-tagline">Let's find your place.</p></div><div class="ma-emblem"><a class="ma-logo-link" href="https://atlas.dvwhomes.com/" aria-label="Open The Metro Atlas"><svg class="atlas-emblem-adjusted" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1012 1012" width="1012" height="1012" role="img" aria-label="The Metro Atlas emblem"><defs><image id="dvwa-art" href="assets/the-metro-atlas.webp" x="0" y="0" width="1012" height="1012"/><clipPath id="dvwa-center"><circle cx="506" cy="506" r="375"/><rect x="132" y="434" width="748" height="144"/></clipPath><clipPath id="dvwa-point-0"><polygon points="873.00,365.12 1299.54,201.39 1299.54,810.61 873.00,646.88"/></clipPath><clipPath id="dvwa-point-1"><polygon points="865.12,665.89 1282.51,851.73 851.73,1282.51 665.89,865.12"/></clipPath><clipPath id="dvwa-point-2"><polygon points="646.88,873.00 810.61,1299.54 201.39,1299.54 365.12,873.00"/></clipPath><clipPath id="dvwa-point-3"><polygon points="346.11,865.12 160.27,1282.51 -270.51,851.73 146.88,665.89"/></clipPath><clipPath id="dvwa-point-4"><polygon points="139.00,646.88 -287.54,810.61 -287.54,201.39 139.00,365.12"/></clipPath><clipPath id="dvwa-point-5"><polygon points="146.88,346.11 -270.51,160.27 160.27,-270.51 346.11,146.88"/></clipPath><clipPath id="dvwa-point-6"><polygon points="365.12,139.00 201.39,-287.54 810.61,-287.54 646.88,139.00"/></clipPath><clipPath id="dvwa-point-7"><polygon points="665.89,146.88 851.73,-270.51 1282.51,160.27 865.12,346.11"/></clipPath></defs><g transform="translate(506 506) rotate(0) translate(367 0) scale(.75 1) translate(-367 0) rotate(-0) translate(-506 -506)"><g clip-path="url(#dvwa-point-0)"><use href="#dvwa-art"/></g></g><g transform="translate(506 506) rotate(45) translate(367 0) scale(.6375 1) translate(-367 0) rotate(-45) translate(-506 -506)"><g clip-path="url(#dvwa-point-1)"><use href="#dvwa-art"/></g></g><g transform="translate(506 506) rotate(90) translate(367 0) scale(.75 1) translate(-367 0) rotate(-90) translate(-506 -506)"><g clip-path="url(#dvwa-point-2)"><use href="#dvwa-art"/></g></g><g transform="translate(506 506) rotate(135) translate(367 0) scale(.6375 1) translate(-367 0) rotate(-135) translate(-506 -506)"><g clip-path="url(#dvwa-point-3)"><use href="#dvwa-art"/></g></g><g transform="translate(506 506) rotate(180) translate(367 0) scale(.75 1) translate(-367 0) rotate(-180) translate(-506 -506)"><g clip-path="url(#dvwa-point-4)"><use href="#dvwa-art"/></g></g><g transform="translate(506 506) rotate(225) translate(367 0) scale(.6375 1) translate(-367 0) rotate(-225) translate(-506 -506)"><g clip-path="url(#dvwa-point-5)"><use href="#dvwa-art"/></g></g><g transform="translate(506 506) rotate(270) translate(367 0) scale(.75 1) translate(-367 0) rotate(-270) translate(-506 -506)"><g clip-path="url(#dvwa-point-6)"><use href="#dvwa-art"/></g></g><g transform="translate(506 506) rotate(315) translate(367 0) scale(.6375 1) translate(-367 0) rotate(-315) translate(-506 -506)"><g clip-path="url(#dvwa-point-7)"><use href="#dvwa-art"/></g></g><g clip-path="url(#dvwa-center)"><use href="#dvwa-art"/></g></svg></a><p class="ma-credit">Designed &amp; Developed by<span>Dustin VandeWeerd · DVW Homes</span></p></div><div class="ma-action"><a class="button contact-button ma-launch" href="https://atlas.dvwhomes.com/">Explore the Atlas <span aria-hidden="true">↗</span></a><p class="ma-access">Always free. No sign-up, ever.</p></div></section>
 <section class="hero wrap" id="about" aria-labelledby="career-heading"><div class="hero-grid"><picture><source srcset="assets/dustin-portrait-202611-480.webp 480w, assets/dustin-portrait-202611-900.webp 900w" sizes="(max-width:700px) 85vw, 340px" type="image/webp"><img src="assets/dustin-portrait-202611-900.jpg" width="900" height="871" fetchpriority="high" alt="Dustin VandeWeerd, REALTOR®"></picture><div class="hero-copy"><p class="career" id="career-heading"><strong>Former Casino Facilities Executive</strong><span>Turned Real Estate Professional</span></p><div class="hero-identity"><div class="identity-primary"><h1 id="name">Dustin VandeWeerd<span class="identity-comma">,</span> <span class="identity-realtor">REALTOR®</span></h1></div><p class="identity-business">DVW Homes · Real Broker, LLC · Iowa License #S73837000</p></div><span class="accent" aria-hidden="true"></span><p class="intro">I help buyers and sellers make confident, reasoned decisions by applying 22+ years in construction and property management with an engineering background.</p><div class="about-social"><a href="https://www.linkedin.com/in/dvwhomes/" target="_blank" rel="noopener noreferrer"><span class="social-icon linkedin-icon" aria-hidden="true">in</span> LinkedIn</a><a href="https://www.facebook.com/dvwhomesdm/" target="_blank" rel="noopener noreferrer"><span class="social-icon facebook-icon" aria-hidden="true">f</span> Facebook</a></div></div></div></section>
 <section class="credentials" id="background" aria-label="Experience and credentials"><div class="wrap credential-grid"><article><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M7 40V17h12V7h13v33M19 17V7m13 12h8v21M4 40h40M12 23v3m0 5v3m12-21v3m0 5v3m0 5v3m13-9v3m0 5v3"/></svg><h3>Former Facilities Director<br>Prairie Meadows Casino</h3><p>Construction, maintenance &amp; facility operations<br>$11M annual budget</p></article><article><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 31v-9a16 16 0 0 1 10-15m12 0a16 16 0 0 1 10 15v9M18 23V6h12v17M5 31h38v8H5z"/></svg><h3>Construction &amp;<br>Property Management</h3><p>22+ years of experience<br>1M+ sq. ft.<br>Over $80M in projects</p></article><article><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M4 23 24 6l20 17M10 19v23h11V28h8v14h10V19"/></svg><h3>Real Estate Investor</h3><p>5+ years residential investing<br>From a 1922 bungalow to modern construction</p></article><article><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M30 37H7V5h34v24M13 13h22M13 20h19"/><circle cx="34" cy="34" r="8"/><path d="m29 41-1 6 6-3 6 3-1-6"/></svg><h3 class="degree">B.S. Engineering</h3><p>Iowa State University</p><hr><p class="pmp"><strong>PMP®</strong><br>Project Management Professional</p></article></div></section>
 <section class="broker wrap" aria-labelledby="broker-heading"><h2 class="section-heading" id="broker-heading">DVW Homes is powered by Real Broker, LLC.</h2><span class="accent" aria-hidden="true"></span><div class="broker-grid"><a class="broker-mark" href="https://onereal.com/dvwhomes" target="_blank" rel="noopener noreferrer"><span>DVW Homes powered by</span><span class="broker-logo-shape" role="img" aria-label="Real Broker, LLC"></span></a><div><h3>Personal service. National resources.</h3><p>$65.22 billion in sales volume<br>131,047 transaction sides · No. 5 nationally by sales volume</p><p class="source-note"><a href="https://www.realtrends.com/ranking/best-real-estate-agents-united-states/brokerages-by-volume/" target="_blank" rel="noopener noreferrer">2025 production · 2026 RealTrends Verified rankings</a></p><a class="button" href="https://onereal.com/dvwhomes" target="_blank" rel="noopener noreferrer">Explore Real <span aria-hidden="true">↗</span></a></div></div></section>
